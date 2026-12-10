@@ -3,7 +3,7 @@
 # ---- Build stage ----
 # Pinned by digest for reproducible builds; the tag is kept for readability and
 # so Dependabot (docker ecosystem) can propose digest bumps.
-FROM rust:1.90-slim@sha256:7fa728f3678acf5980d5db70960cf8491aff9411976789086676bdf0c19db39e AS builder
+FROM rust:1.100-slim@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS builder
 WORKDIR /app
 
 COPY . .
